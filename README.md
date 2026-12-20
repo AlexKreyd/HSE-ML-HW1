@@ -2,7 +2,7 @@
 
 На тесте лучшая модель попала в пределы 10% от реальной цены для **452 из 1 000 машин**. У обычной линейной регрессии таких попаданий было 247.
 
-[Ноутбук с расчётами](AI_HW1_Regression_with_inference_pro.ipynb) · [Приложение](app.py) · [Обученная модель](model.pickle)
+[Открыть приложение](https://alexkreyd-hse-ml-hw1.streamlit.app/) · [Ноутбук с расчётами](AI_HW1_Regression_with_inference_pro.ipynb) · [Код приложения](app.py) · [Обученная модель](model.pickle)
 
 ## Данные
 
