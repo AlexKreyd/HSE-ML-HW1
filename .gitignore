@@ -1,0 +1,8 @@
+.venv/
+.work/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+/cars_train.csv
+/cars_test.csv
+/profile.html
